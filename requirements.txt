@@ -1,2 +1,2 @@
-python-dateutil==3.0.0
+python-dateutil==4.0.0
 PyGithub==2.10.0
